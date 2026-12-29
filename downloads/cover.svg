@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="344" viewBox="0 0 1280 344" role="img" aria-labelledby="name desc">
+  <title id="name">AI Interview 750</title>
+  <desc id="desc">2026 research for 2027 interviews. A stack of practice cards on machine learning, retrieval and agents.</desc>
+  <defs>
+    <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#345462"/></pattern>
+    <linearGradient id="shade" x2="1" y2="0.4"><stop stop-color="#0B1B29"/><stop offset="1" stop-color="#112E36"/></linearGradient>
+  </defs>
+  <rect width="1280" height="344" fill="url(#shade)" rx="24"/>
+  <path d="M760 0h496q24 0 24 24v296q0 24-24 24H760z" fill="url(#grid)"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <rect x="59" y="51" width="14" height="14" fill="#80edc9" rx="3"/>
+    <text x="87" y="65" font-size="18" font-weight="bold" letter-spacing="3" fill="#82eaca">2026 RESEARCH  /  2027 INTERVIEWS</text>
+    <text x="54" y="165" font-size="91" font-weight="700" fill="#f6f6ef" letter-spacing="-4">AI Interview <tspan fill="#80edc9">750</tspan></text>
+    <text x="60" y="221" font-size="29" fill="#d5e2e6">Practise one question. Defend your answer.</text>
+    <path d="M60 259H682" stroke="#35505c"/>
+    <text x="60" y="300" font-size="21" font-weight="bold" fill="#e6f1f1">17 categories<tspan fill="#80edc9">   /   </tspan>61 topics<tspan fill="#80edc9">   /   </tspan>5 role tracks</text>
+    <g transform="translate(853 61) rotate(9 154 109)"><rect width="326" height="218" fill="#f4b878" stroke="#102736" stroke-width="3" rx="16"/></g>
+    <g transform="translate(830 66) rotate(0 154 109)"><rect width="326" height="218" fill="#80edc9" stroke="#102736" stroke-width="3" rx="16"/></g>
+    <g transform="translate(805 69) rotate(-8 154 109)">
+      <rect width="326" height="218" fill="#f7f6ed" stroke="#102736" stroke-width="3" rx="16"/>
+      <text x="25" y="40" fill="#156d61" font-size="18" font-weight="700" letter-spacing="2">Q401</text>
+      <text x="301" y="40" fill="#156d61" font-size="15" font-weight="700" text-anchor="end" letter-spacing="2">RAG</text>
+      <path d="M25 58H300" stroke="#b6ccc3"/>
+      <text x="25" y="95" font-size="24" font-weight="bold" fill="#152e36">The right document</text>
+      <text x="25" y="125" font-size="24" font-weight="bold" fill="#152e36">never shows up.</text>
+      <text x="25" y="165" font-size="22" fill="#325450">Where would you</text>
+      <text x="25" y="191" font-size="22" fill="#325450">look first?</text>
+      <path d="M258 184h38m-11-11 11 11-11 11" fill="none" stroke="#156d61" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+</svg>
