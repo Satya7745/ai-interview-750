@@ -1,0 +1,28 @@
+name: New interview report
+description: Share a public report and the concept it tested
+body:
+  - type: markdown
+    attributes:
+      value: Keep personal details, confidential materials and restricted assessments out of submissions.
+  - type: input
+    id: link
+    attributes:
+      label: Public link
+    validations:
+      required: true
+  - type: input
+    id: role
+    attributes:
+      label: Role
+    validations:
+      required: true
+  - type: input
+    id: month
+    attributes:
+      label: Approximate interview month, if known
+  - type: textarea
+    id: concept
+    attributes:
+      label: The concept in your own words
+    validations:
+      required: true

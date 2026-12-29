@@ -1,0 +1,22 @@
+name: Wording or accuracy
+description: Suggest a clearer or more accurate question
+body:
+  - type: input
+    id: question
+    attributes:
+      label: Question ID
+      placeholder: Q401
+    validations:
+      required: true
+  - type: textarea
+    id: wording
+    attributes:
+      label: Your proposed wording
+    validations:
+      required: true
+  - type: textarea
+    id: example
+    attributes:
+      label: One example showing why the change matters
+    validations:
+      required: true
