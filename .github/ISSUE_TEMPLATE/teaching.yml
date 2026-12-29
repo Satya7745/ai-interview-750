@@ -1,0 +1,21 @@
+name: Teaching improvement
+description: Improve a tutor, lesson or exercise
+body:
+  - type: input
+    id: topic
+    attributes:
+      label: Topic or question ID
+    validations:
+      required: true
+  - type: textarea
+    id: counterexample
+    attributes:
+      label: A small counterexample
+  - type: textarea
+    id: mixup
+    attributes:
+      label: A common mix-up
+  - type: textarea
+    id: scoring
+    attributes:
+      label: A way to score a response fairly

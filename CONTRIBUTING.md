@@ -2,7 +2,7 @@
 
 # Improve a question
 
-A good correction helps another learner say something more precise. Use [an issue](https://github.com/Satya7745/ai-interview-750/issues/new) or a small pull request.
+A good correction helps another learner say something more precise. Use [an issue](https://github.com/Satya7745/ai-interview-750/issues/new/choose) or a small pull request.
 
 - **Wording or accuracy** — Give the question ID, your proposed wording and one example showing why the change matters.
 - **New interview report** — Share a public link, role, approximate interview month if known, and the concept in your own words. Keep personal details, confidential materials and restricted assessments out of submissions.
